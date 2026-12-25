@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心官网入口网页版_溏心官网入口直达_溏心网页版在线入口</title>
+<meta name="description" content="溏心官网入口网页版是溏心品牌官方网页版在线访问通道，提供官网入口直达指引、网页版登录方式、流心烘焙风味矩阵与品牌最新资讯，浏览器打开即可访问。">
+<meta name="keywords" content="溏心官网入口网页版,溏心官网入口,溏心网页版,溏心官方入口,溏心流心烘焙">
+<meta name="theme-color" content="#1E3A34">
+<link rel="canonical" href="https://www.tangxin-bakery.example/entry">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "溏心",
+      "url": "https://www.tangxin-bakery.example/entry",
+      "description": "溏心是一个专注半熟流心烘焙的品牌，主营流心蛋黄酥、溏心蛋挞、半熟芝士蛋糕等产品，提供官方网页版访问入口。",
+      "foundingDate": "2014",
+      "areaServed": "中国",
+      "sameAs": ["https://www.tangxin-bakery.example"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "溏心官网入口网页版",
+      "url": "https://www.tangxin-bakery.example/entry",
+      "inLanguage": "zh-CN",
+      "description": "溏心官网入口网页版直达页面，支持网页版在线登录与风味查询。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#E08A2B;
+  --brand-deep:#B96A17;
+  --deep:#1E3A34;
+  --deep-2:#2C4F46;
+  --ink:#232A28;
+  --muted:#5C6B66;
+  --bg:#F4F7F5;
+  --surface:#FFFFFF;
+  --line:#DFE7E3;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(30,58,52,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.15rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(244,247,245,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--deep);display:inline-flex;align-items:center;gap:.35rem}
+.logo em{font-style:normal;color:var(--brand)}
+.logo-dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--brand);display:inline-block}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.fav-badge{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;color:var(--deep);font-weight:700;
+  transition:border-color .2s,background .2s;
+}
+.fav-badge:hover{border-color:var(--brand);background:#FFF7EC}
+.fav-badge .star{color:var(--brand)}
+.nav-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.6rem;height:2.6rem;border-radius:12px;
+  background:var(--surface);border:1px solid var(--line);color:var(--deep);
+  font-size:1.15rem;cursor:pointer;transition:background .2s,border-color .2s;
+}
+.nav-toggle:hover{border-color:var(--brand);background:#FFF7EC}
+.nav-links{
+  display:none;
+  position:absolute;left:0;right:0;top:100%;
+  background:var(--surface);border-bottom:1px solid var(--line);
+  box-shadow:var(--shadow);
+  flex-direction:column;padding:.4rem 1.15rem 1rem;
+}
+.nav-links.open{display:flex}
+.nav-links a{
+  display:block;padding:.75rem .2rem;border-bottom:1px solid var(--line);
+  color:var(--deep);font-weight:600;font-size:.98rem;
+}
+.nav-links a:last-child{border-bottom:none}
+.nav-links a:hover{color:var(--brand-deep)}
+
+@media (min-width:900px){
+  .nav-toggle{display:none}
+  .nav-links{
+    display:flex;position:static;flex-direction:row;
+    background:transparent;border:none;box-shadow:none;padding:0;gap:.2rem;
+  }
+  .nav-links a{border:none;padding:.5rem .85rem;border-radius:999px;transition:background .2s,color .2s}
+  .nav-links a:hover{background:rgba(30,58,52,.08);color:var(--brand-deep)}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(155deg,#1E3A34 0%,#274B41 55%,#335F51 100%);
+  padding:3.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;width:26rem;height:26rem;border-radius:50%;
+  right:-9rem;top:-9rem;
+  background:radial-gradient(circle,rgba(224,138,43,.42),rgba(224,138,43,0) 68%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;gap:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);font-weight:800;margin:0 0 .6rem;
+}
+.hero .eyebrow{color:#F5C079}
+.hero h1{
+  font-size:clamp(1.8rem,5.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.02em;
+}
+.hero h1 span{color:#F7BE74}
+.hero p{margin:0 0 1.6rem;color:#DCE8E3;font-size:1.02rem;max-width:44rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.85rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,border-color .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#20261F}
+.btn-primary:hover{background:#F09Y}
+.hero .btn-primary:hover{background:#F2A94F}
+.btn-ghost{background:transparent;color:#EAF4F0;border-color:rgba(234,244,240,.45)}
+.btn-ghost:hover{border-color:#F7BE74;color:#F7BE74}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 18px 44px rgba(0,0,0,.28);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.8rem;color:#BFD5CD;padding:.6rem .9rem;background:rgba(0,0,0,.18)}
+
+@media (min-width:900px){
+  .hero{padding:4.6rem 0 5rem}
+  .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:3rem}
+}
+
+/* ---------- Sections ---------- */
+.section{padding:3.2rem 0}
+.section-alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.35rem,3.4vw,2rem);line-height:1.35;margin:0 0 .9rem;color:var(--deep);font-weight:800}
+h3{font-size:1.05rem;margin:0 0 .4rem;color:var(--deep);font-weight:800}
+.lead{color:var(--muted);max-width:46rem;margin:0 0 1.8rem}
+@media (min-width:1024px){.section{padding:4.4rem 0}}
+
+/* ---------- Brand ---------- */
+.brand-grid{display:grid;gap:2rem;align-items:center}
+.brand-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.brand-figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.brand-copy p{color:var(--muted);margin:0 0 1rem}
+.brand-copy strong{color:var(--deep)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{
+  background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  transition:border-color .2s,background .2s;
+}
+.section-alt .stat{background:var(--bg)}
+.stat:hover{border-color:var(--brand);background:#FFF8EE}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+@media (min-width:900px){
+  .brand-grid{grid-template-columns:.95fr 1.05fr;gap:3rem}
+  .stats{grid-template-columns:repeat(4,1fr)}
+}
+
+/* ---------- Search ---------- */
+.search-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-bottom:1.6rem}
+.search-bar input{
+  flex:1 1 15rem;min-width:0;
+  padding:.8rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);font-size:.95rem;font-family:inherit;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-bar input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(224,138,43,.18);outline:none}
+.hint{font-size:.85rem;color:var(--muted)}
+.hint.warn{color:var(--brand-deep);font-weight:600}
+
+/* ---------- Cards ---------- */
+.grid{display:grid;gap:1.25rem}
+@media (min-width:768px){.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.grid-cards{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(224,138,43,.5)}
+.card-img{position:relative;overflow:hidden}
+.card-img img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tagline{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(30,58,52,.86);color:#F2A94F;
+  font-size:.72rem;font-weight:700;letter-spacing:.08em;padding:.25rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0 0 1rem;flex:1}
+.card-actions{display:flex;gap:.5rem;border-top:1px solid var(--line);padding-top:.85rem}
+.act-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  padding:.5rem .4rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);font-size:.82rem;font-family:inherit;
+  cursor:pointer;font-weight:600;transition:background .2s,color .2s,border-color .2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#FFF8EE}
+.act-btn.active{background:var(--deep);border-color:var(--deep);color:#F2A94F}
+.act-btn.active .like-count{color:#F7BE74}
+
+/* ---------- Entry ---------- */
+.steps{display:grid;gap:1rem;margin:0 0 1.8rem}
+@media (min-width:768px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;transition:border-color .2s,transform .2s;
+}
+.section-alt .step{background:var(--bg)}
+.step:hover{border-color:var(--brand);transform:translateY(-4px)}
+.step-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--deep);color:#F7BE74;
+  font-weight:800;font-size:.95rem;margin-bottom:.75rem;
+}
+.step p{color:var(--muted);font-size:.9rem;margin:0}
+.compare{display:grid;gap:1rem}
+@media (min-width:768px){.compare{grid-template-columns:repeat(2,1fr)}}
+.compare-box{border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;background:var(--surface)}
+.compare-box h3{color:var(--brand-deep)}
+.compare-box ul li{color:var(--muted);font-size:.9rem;padding-left:1.2rem;position:relative;margin-bottom:.4rem}
+.compare-box ul li::before{content:"";position:absolute;left:0;top:.65rem;width:.42rem;height:.42rem;border-radius:50%;background:var(--brand)}
+
+/* ---------- News ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag-btn{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+  color:var(--muted);font-size:.85rem;font-weight:600;font-family:inherit;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--deep);border-color:var(--deep);color:#F2A94F}
+.news-list{display:grid;gap:1rem}
+@media (min-width:768px){.news-list{grid-template-columns:repeat(2,1fr)}}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:rgba(224,138,43,.55);box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-meta{display:flex;align-items:center;gap:.55rem;font-size:.78rem;color:var(--muted);margin-bottom:.5rem}
+.news-cat{background:#FFF2DE;color:var(--brand-deep);font-weight:700;padding:.15rem .55rem;border-radius:999px}
+.news-item h3{margin-bottom:.4rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:rgba(224,138,43,.6)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.2rem;background:transparent;border:none;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--deep);text-align:left;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ico{
+  flex:none;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--bg);
+  display:inline-flex;align-items:center;justify-content:center;color:var(--brand-deep);
+  font-size:1rem;transition:transform .25s,background .25s,color .25s;
+}
+.faq-item.open .faq-q .ico{background:var(--brand);color:#1F261F;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.92rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--deep);color:#C9DBD4;padding:2.8rem 0 1.6rem}
+.footer-grid{display:grid;gap:1.8rem}
+@media (min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;color:#A9C1B9;margin:0 0 .8rem}
+.site-footer a:hover{color:#F7BE74}
+.footer-links li{margin-bottom:.45rem;font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.75rem;justify-content:space-between;align-items:center;
+  font-size:.82rem;color:#93AFA6;
+}
+.copy-btn{
+  background:transparent;border:1px solid rgba(255,255,255,.28);color:#DCE8E3;
+  padding:.5rem 1.1rem;border-radius:999px;font-size:.82rem;font-family:inherit;
+  cursor:pointer;font-weight:600;transition:background .2s,border-color .2s,color .2s;
+}
+.copy-btn:hover{border-color:#F7BE74;color:#F7BE74;background:rgba(247,190,116,.08)}
+
+/* ---------- Toast & Top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:var(--deep);color:#F2F7F5;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.24);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  border:1px solid rgba(247,190,116,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:110;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--surface);color:var(--deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#1F261F;transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#home" class="logo" aria-label="溏心官网入口网页版首页">
+      <span class="logo-dot" aria-hidden="true"></span>溏心<em>·</em>官网入口
+    </a>
+    <div class="header-tools">
+      <a class="fav-badge" href="#flavors" aria-label="查看我的收藏数量">
+        <span class="star" aria-hidden="true">★</span>收藏 <span id="favCount">0</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#brand">品牌故事</a>
+      <a href="#flavors">风味矩阵</a>
+      <a href="#entry">入口指引</a>
+      <a href="#news">品牌动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Official Web Entry</p>
+      <h1>溏心官网入口网页版<span>，浏览器直达官方通道</span></h1>
+      <p>溏心官网入口网页版是品牌面向所有流心爱好者开放的官方网页版在线访问通道。无需下载客户端，在手机、平板与电脑浏览器中打开官方入口，即可完成登录、查看在售风味、查询门店与参与当季活动，账号数据与官方系统实时同步。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#entry">进入网页版入口指引</a>
+        <a class="btn btn-ghost" href="#flavors">浏览六款主力风味</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=900&q=80" alt="溏心品牌烘焙工坊中刚出炉的流心糕点陈列" width="900" height="675">
+      <figcaption>溏心官网入口网页版 · 官方页面实拍</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="brand">
+  <div class="wrap">
+    <div class="brand-grid">
+      <figure class="brand-figure">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="溏心烘焙师在操作台前检查半熟芝士蛋糕的烘烤状态" width="800" height="640" loading="lazy">
+      </figure>
+      <div class="brand-copy">
+        <p class="eyebrow">品牌故事</p>
+        <h2>十余年只做一件半熟的事</h2>
+        <p>2014 年，溏心在一间三十平方米的烘焙工作室里，出炉了第一枚流心蛋黄酥。此后十余年，团队反复打磨的只有一件事：把<strong>「半熟」</strong>做到稳定——咸蛋黄要流而不散，芝士要凝而不硬，巧克力要融而不苦。</p>
+        <p>如今的溏心拥有覆盖 210 座城市的门店与配送网络，产品线从蛋黄酥延伸到蛋挞、半熟芝士、熔岩蛋糕与大福。每一款出品都要经过 38 道检验环节，才有资格挂上「溏心」这个名字。溏心官网入口网页版，正是这套标准对外呈现的官方窗口。</p>
+        <div class="stats">
+          <div class="stat"><b>12</b><span>年烘焙工艺积累</span></div>
+          <div class="stat"><b>38</b><span>道出品检验环节</span></div>
+          <div class="stat"><b>210</b><span>座城市门店与配送</span></div>
+          <div class="stat"><b>4.9</b><span>用户综合评分</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="flavors">
+  <div class="wrap">
+    <p class="eyebrow">风味矩阵</p>
+    <h2>网页版同步在售的六款流心风味</h2>
+    <p class="lead">溏心官网入口网页版与门店库存实时打通，你在页面上看到的状态，就是当前可下单的状态。点击下方按钮可以为你偏爱的风味点赞或收藏，收藏数量会显示在页面右上角。</p>
+
+    <div class="search-bar">
+      <label class="sr-only" for="flavorSearch">搜索风味</label>
+      <input id="flavorSearch" type="search" placeholder="搜索风味，例如：流心、芝士、蛋挞、抹茶">
+      <span class="hint" id="searchHint" role="status">共 6 款风味</span>
+    </div>
+
+    <div class="grid grid-cards" id="flavorGrid">
+
+      <article class="card filterable" data-key="流心 蛋黄酥 酥皮">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="溏心流心蛋黄酥切开后咸蛋黄缓缓流出" width="700" height="525" loading="lazy">
+          <span class="card-tagline">招牌</span>
+        </div>
+        <div class="card-body">
+          <h3>流心蛋黄酥</h3>
+          <p>红豆沙包裹咸蛋黄，中心保留半流状态，酥皮共 18 层，入口先沙后流，是溏心最具代表性的出品。</p>
+          <div class="card-actions">
+            <button class="act-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">128</span></button>
+            <button class="act-btn fav-btn" type="button" aria-pressed="false"><span class="fav-icon" aria-hidden="true">☆</span><span class="fav-label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card filterable" data-key="蛋挞 焦糖 布丁 溏心">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=80" alt="溏心蛋挞焦糖布丁内芯低温慢烤后的表面" width="700" height="525" loading="lazy">
+          <span class="card-tagline">现烤</span>
+        </div>
+        <div class="card-body">
+          <h3>溏心蛋挞</h3>
+          <p>焦糖布丁内芯低温慢烤，中心微微晃动；凉食同样顺滑不腻，是网页版复购率最高的一款。</p>
+          <div class="card-actions">
+            <button class="act-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">96</span></button>
+            <button class="act-btn fav-btn" type="button" aria-pressed="false"><span class="fav-icon" aria-hidden="true">☆</span><span class="fav-label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card filterable" data-key="半熟 芝士 蛋糕 温泉">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="溏心半熟芝士蛋糕切面呈渐变层的成品特写" width="700" height="525" loading="lazy">
+          <span class="card-tagline">人气</span>
+        </div>
+        <div class="card-body">
+          <h3>半熟芝士蛋糕</h3>
+          <p>温泉烘烤工艺，切面呈渐变层，奶香与芝士的酸味彼此平衡，冷藏四小时后风味最完整。</p>
+          <div class="card-actions">
+            <button class="act-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">143</span></button>
+            <button class="act-btn fav-btn" type="button" aria-pressed="false"><span class="fav-icon" aria-hidden="true">☆</span><span class="fav-label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card filterable" data-key="熔岩 巧克力 可可 流心">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="溏心流心可可熔岩切开后巧克力内芯流出" width="700" height="525" loading="lazy">
+          <span class="card-tagline">热食</span>
+        </div>
+        <div class="card-body">
+          <h3>流心可可熔岩</h3>
+          <p>选用 70% 黑巧克力，加热 20 秒后内芯呈丝绸状流出，苦甜比例克制，适合搭配无糖饮品。</p>
+          <div class="card-actions">
+            <button class="act-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">77</span></button>
+            <button class="act-btn fav-btn" type="button" aria-pressed="false"><span class="fav-icon" aria-hidden="true">☆</span><span class="fav-label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card filterable" data-key="抹茶 大福 糯米 溏心">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=700&q=80" alt="溏心抹茶溏心大福外层糯米皮与抹茶粉细节" width="700" height="525" loading="lazy">
+          <span class="card-tagline">清爽</span>
+        </div>
+        <div class="card-body">
+          <h3>抹茶溏心大福</h3>
+          <p>宇治抹茶粉与奶油芝士夹心，外层糯米皮冷藏之后仍然柔软，抹茶的回甘收得干净。</p>
+          <div class="card-actions">
+            <button class="act-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">64</span></button>
+            <button class="act-btn fav-btn" type="button" aria-pressed="false"><span class="fav-icon" aria-hidden="true">☆</span><span class="fav-label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card filterable" data-key="海盐 焦糖 泡芙 奶油">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="溏心海盐焦糖泡芙现灌奶油后的薄脆外壳" width="700" height="525" loading="lazy">
+          <span class="card-tagline">限定</span>
+        </div>
+        <div class="card-body">
+          <h3>海盐焦糖泡芙</h3>
+          <p>焦糖海盐奶油现灌现售，外壳薄脆不易回软；冷藏两小时后风味更佳，属于季节限定款。</p>
+          <div class="card-actions">
+            <button class="act-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">58</span></button>
+            <button class="act-btn fav-btn" type="button" aria-pressed="false"><span class="fav-icon" aria-hidden="true">☆</span><span class="fav-label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="hint" id="emptyHint" role="status" hidden>没有匹配到对应风味，试试搜索「流心」「芝士」或「蛋挞」。</p>
+  </div>
+</section>
+
+<section class="section" id="entry">
+  <div class="wrap">
+    <p class="eyebrow">入口指引</p>
+    <h2>三步完成溏心官网入口网页版的访问</h2>
+    <p class="lead">溏心官网入口网页版不依赖任何插件或安装包，只要能打开浏览器，就能进入官方系统。以下三步覆盖绝大多数访问场景，按顺序操作即可。</p>
+
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">01</span>
+        <h3>打开任意现代浏览器</h3>
+        <p>Chrome、Safari、Edge 乃至微信内置浏览器均可正常访问溏心官网入口网页版，无需额外下载组件，手机与平板同样适用。</p>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <h3>确认官方入口地址</h3>
+        <p>在地址栏核对官方域名，或直接使用本页提供的入口按钮跳转，避免误入第三方仿冒页面造成账号信息泄露。</p>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <h3>选择登录方式</h3>
+        <p>支持手机号验证码登录与微信授权登录两种方式，登录后自动同步会员等级、优惠券与默认收货地址，无需重复填写。</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="compare-box">
+        <h3>网页版更合适的场景</h3>
+        <ul>
+          <li>临时查看订单进度与配送轨迹</li>
+          <li>跨设备查看会员权益与优惠券</li>
+          <li>快速报名当季线下体验活动</li>
+          <li>在公共设备登录后即用即退</li>
+        </ul>
+      </div>
+      <div class="compare-box">
+        <h3>与客户端的同步说明</h3>
+        <ul>
+          <li>网页版与客户端共用同一账号体系</li>
+          <li>订单、优惠券与收藏在两个端实时同步</li>
+          <li>不会出现券失效、订单丢失等异常</li>
+          <li>网页版更适合临时访问，无需常驻后台</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="news">
+  <div class="wrap">
+    <p class="eyebrow">品牌动态</p>
+    <h2>溏心官网入口网页版最新资讯</h2>
+    <p class="lead">新品上线、入口公告与线下活动都会在此同步更新。使用下方标签可快速筛选你关心的内容类型。</p>
+
+    <div class="tags" id="newsTags" role="group" aria-label="资讯标签筛选">
+      <button class="tag-btn active" type="button" data-tag="全部">全部</button>
+      <button class="tag-btn" type="button" data-tag="新品">新品</button>
+      <button class="tag-btn" type="button" data-tag="公告">公告</button>
+      <button class="tag-btn" type="button" data-tag="活动">活动</button>
+    </div>
+
+    <div class="news-list" id="newsList">
+
+      <article class="news-item" data-tags="新品">
+        <div class="news-meta"><span class="news-cat">新品</span><span>2026-12-18</span></div>
+        <h3>冬季限定「炙烤芝士流心」上线</h3>
+        <p>表面现炙出微焦糖壳，内芯保持半流状态，网页版已开放当日预约，门店限量供应至二月底。</p>
+      </article>
+
+      <article class="news-item" data-tags="公告">
+        <div class="news-meta"><span class="news-cat">公告</span><span>2026-12-12</span></div>
+        <h3>官网入口网页版页面升级说明</h3>
+        <p>登录流程合并为单步验证，页面加载速度提升约四成，旧版入口地址仍可自动跳转至当前页面。</p>
+      </article>
+
+      <article class="news-item" data-tags="活动">
+        <div class="news-meta"><span class="news-cat">活动</span><span>2026-12-06</span></div>
+        <h3>溏心流心体验日开放报名</h3>
+        <p>每月一期的小型体验课，现场演示蛋黄酥开酥与蛋挞装盘技巧，网页版会员可直接提交报名信息。</p>
+      </article>
+
+      <article class="news-item" data-tags="新品 公告">
+        <div class="news-meta"><span class="news-cat">新品</span><span>2026-11-27</span></div>
+        <h3>半熟芝士蛋糕推出双拼装规格</h3>
+        <p>原味与焦香双拼组合，适合两到三人分享；网页版下单时可自行选择冷链配送时段。</p>
+      </article>
+
+      <article class="news-item" data-tags="活动">
+        <div class="news-meta"><span class="news-cat">活动</span><span>2026-11-15</span></div>
+        <h3>门店现烤时段查询功能上线</h3>
+        <p>网页版新增各城门店的出炉时间表，可在下单前确认下一炉蛋挞与泡芙的具体时间。</p>
+      </article>
+
+      <article class="news-item" data-tags="公告">
+        <div class="news-meta"><span class="news-cat">公告</span><span>2026-11-02</span></div>
+        <h3>账号安全提醒与验证码规则更新</h3>
+        <p>短信验证码有效时间调整为五分钟，同一设备连续登录失败将触发二次校验，请留意查收通知。</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">常见问题</p>
+    <h2>关于溏心官网入口网页版的疑问解答</h2>
+    <p class="lead">以下整理了用户在使用网页版入口时最常提出的五个问题，点击问题即可展开查看说明。</p>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">溏心官网入口网页版和客户端是同一个账号吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>是同一个账号。网页版与客户端共用会员体系，登录后的等级、优惠券、收藏与订单记录完全一致，任意一端操作后另一端都会实时更新。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">网页版需要下载或安装任何东西吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不需要。溏心官网入口网页版运行在浏览器环境中，无需安装插件或扩展程序，也无需申请额外存储权限，使用完关闭页面即可退出。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">忘记密码无法登录网页版怎么办？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可直接使用手机号加短信验证码的方式登录，无需密码。若原手机号已停用，可在登录页提交身份信息进行账号申诉，审核通过后更换绑定号码。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">网页版能看到全部在售风味吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。网页版库存与门店系统实时打通，在售状态、剩余份数与出炉时段都会同步显示；季节限定款下架后会自动从列表中移除。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何确认自己打开的是官方入口？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>请以本页提供的入口按钮与官方域名为准。若在搜索引擎结果中看到相似名称的页面，务必核对域名后再输入账号信息，避免信息被第三方截获。</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>溏心 · 官网入口网页版</h3>
+        <p>溏心是专注半熟流心烘焙的品牌，从一枚流心蛋黄酥开始，把「流而不散、凝而不硬」的出品标准坚持了十余年。本页为官方网页版入口通道，浏览器打开即可访问。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#flavors">风味矩阵</a></li>
+          <li><a href="#entry">入口指引</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>入口说明</h3>
+        <ul class="footer-links">
+          <li>支持手机号验证码登录</li>
+          <li>支持微信授权登录</li>
+          <li>多端数据实时同步</li>
+          <li>无需安装任何插件</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溏心 品牌官方页面 · 溏心官网入口网页版</span>
+      <button class="copy-btn" id="copyLink" type="button">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 2. Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 3. 风味搜索过滤 */
+  var searchInput = document.getElementById('flavorSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#flavorGrid .filterable'));
+
+  function runFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key') || '')).toLowerCase();
+      var match = kw === '' || text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    searchHint.textContent = kw === '' ? '共 6 款风味' : ('找到 ' + visible + ' 款匹配风味');
+    searchHint.classList.toggle('warn', kw !== '' && visible === 0);
+    emptyHint.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', runFilter);
+  searchInput.addEventListener('search', runFilter);
+
+  /* 4. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('active');
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) toast('已为这款风味点赞');
+    });
+  });
+
+  /* 5. 收藏状态切换 + 顶栏计数 */
+  var favCountEl = document.getElementById('favCount');
+  var favTotal = 0;
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('.fav-icon').textContent = on ? '★' : '☆';
+      btn.querySelector('.fav-label').textContent = on ? '已收藏' : '收藏';
+      favTotal += on ? 1 : -1;
+      if (favTotal < 0) favTotal = 0;
+      favCountEl.textContent = favTotal;
+      toast(on ? '已加入收藏，可在右上角查看数量' : '已取消收藏');
+    });
+  });
+
+  /* 6. 资讯标签筛选 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#newsTags .tag-btn'));
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  tagBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      tagBtns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var tag = btn.getAttribute('data-tag');
+      var shown = 0;
+      newsItems.forEach(function (item) {
+        var tags = (item.getAttribute('data-tags') || '').split(' ');
+        var match = tag === '全部' || tags.indexOf(tag) > -1;
+        item.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      toast(tag === '全部' ? '已显示全部资讯' : ('已筛选「' + tag + '」共 ' + shown + ' 条'));
+    });
+  });
+
+  /* 7. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.closest('.faq-item');
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.ico').textContent = open ? '+' : '+';
+      ans.style.maxHeight = open ? (ans.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 8. 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        toast('官网入口网页版链接已复制');
+      }).catch(function () {
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制');
+    }
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
